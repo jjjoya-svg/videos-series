@@ -1,0 +1,16 @@
+Le pides un reel a la AI y te sale algo correcto, pero genérico.
+
+No es que la AI sea mala. Es que no le diste contexto.
+
+No sabe esto y por eso te devuelve el promedio:
+
+👉 Quién eres
+👉 A quién le hablas
+👉 Qué piensas distinto
+👉 Qué historia tienes
+
+La AI acelera la ejecución. El contexto decide la dirección.
+
+📩 Escríbeme CONTEXTO por mensaje directo y lo revisamos juntos.
+
+#MarketingDigital #InteligenciaArtificial #MarketingConAI
